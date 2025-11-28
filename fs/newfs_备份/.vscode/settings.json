@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "ddriver.h": "c"
+    },
+    "cmake.sourceDirectory": "/wsl.localhost/Ubuntu/home/malcolmwang/user-land-filesystem/fs/newfs_beta"
+}

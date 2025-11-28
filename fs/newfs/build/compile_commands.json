@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/malcolmwang/user-land-filesystem/fs/newfs/build",
+  "command": "/usr/bin/gcc  -I/home/malcolmwang/user-land-filesystem/fs/newfs/./include  -D_FILE_OFFSET_BITS=64 -no-pie -g -Wall --pedantic -g -o CMakeFiles/newfs.dir/src/nfs.c.o -c /home/malcolmwang/user-land-filesystem/fs/newfs/src/nfs.c",
+  "file": "/home/malcolmwang/user-land-filesystem/fs/newfs/src/nfs.c",
+  "output": "CMakeFiles/newfs.dir/src/nfs.c.o"
+},
+{
+  "directory": "/home/malcolmwang/user-land-filesystem/fs/newfs/build",
+  "command": "/usr/bin/gcc  -I/home/malcolmwang/user-land-filesystem/fs/newfs/./include  -D_FILE_OFFSET_BITS=64 -no-pie -g -Wall --pedantic -g -o CMakeFiles/newfs.dir/src/nfs_utils.c.o -c /home/malcolmwang/user-land-filesystem/fs/newfs/src/nfs_utils.c",
+  "file": "/home/malcolmwang/user-land-filesystem/fs/newfs/src/nfs_utils.c",
+  "output": "CMakeFiles/newfs.dir/src/nfs_utils.c.o"
+}
+]

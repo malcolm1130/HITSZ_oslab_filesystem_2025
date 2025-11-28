@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "ddriver.h": "c"
+    },
+    "cmake.sourceDirectory": "/home/malcolmwang/user-land-filesystem/fs/newfs"
+}
